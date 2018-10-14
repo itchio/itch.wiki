@@ -11,6 +11,6 @@ Its intended audience includes:
 
 If you find a typo, a factual inaccuracy, or an important caveat not covered in this book, feel free to submit a pull request directly on our GitHub repository:
 
-https://github.com/itchio/itch (the book lives in the docs/ folder)
+https://github.com/itchio/itch-docs
 
 One could argue that a git repository is, in fact, not the best way to encourage people to contribute to your book. However, GitHub is easy to sign up for and provides file editing and PR submission functionality without leaving the browser, which seems like an adequate compromise between "low barrier to entry" and "high overhead for maintainers".
